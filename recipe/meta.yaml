@@ -1,5 +1,5 @@
 {% set name = "rectangle-packer" %}
-{% set version = "2.1.1" %}
+{% set version = "2.2.0" %}
 
 
 package:
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 21f4ae5213b13ae34194172ce166871228d3dcc212054fa8f16483dbeaffdf25
+  sha256: cdc52fcc50e572c6f330dfde3653cf1069fd3cfc9abd28ac53677ab8de3df0bc
 
 build:
-  number: 2
+  number: 0
   script: {{ PYTHON }} -m pip install . -vv
 
 requirements:
